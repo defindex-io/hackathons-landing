@@ -207,7 +207,7 @@ function Nav() {
   return (
     <header className="nav">
       <a href="#top" className="nav-logo" aria-label="DeFindex hackathons home">
-        <img src="/brand/defindex-horizontal-color-for-dark.png" alt="DeFindex" width={150} height={30} />
+        <img src="/brand/defindex-logo.svg" alt="DeFindex" width={145} height={30} />
       </a>
       <nav aria-label="Sections">
         <a href="#start">Quickstart</a>
@@ -241,9 +241,6 @@ function Hero() {
             Get an API key
           </a>
         </div>
-      </div>
-      <div className="hero-art" aria-hidden="true">
-        <img src="/brand/glass-03.png" alt="" />
       </div>
       <dl className="hero-facts">
         <div>
@@ -318,7 +315,7 @@ function Quickstart() {
 
 function Strategies() {
   return (
-    <section className="section section-purple" id="strategies">
+    <section className="section" id="strategies">
       <div className="section-head">
         <h2>Blend strategies on testnet</h2>
         <p>
@@ -381,7 +378,7 @@ function Strategies() {
 
 function BuildSection() {
   return (
-    <section className="section section-dark" id="build">
+    <section className="section" id="build">
       <div className="section-head">
         <h2>Build a vault request</h2>
         <p>
@@ -480,7 +477,7 @@ function ContractSection() {
 
 function Ideas() {
   return (
-    <section className="section section-green" id="ideas">
+    <section className="section" id="ideas">
       <div className="section-head">
         <h2>Things you could build this weekend</h2>
         <p>Anything that holds money for a while can earn on it. A few to start from.</p>
@@ -528,13 +525,13 @@ function Siblings() {
           <span className="sibling-url">links.paltalabs.io/hackathons</span>
         </a>
         <a className="sibling sibling-soroswap" href="https://hackathons.soroswap.finance">
-          <img src="/brand/soroswap-horizontal-purple.svg" alt="Soroswap" width={150} height={40} />
+          <img src="/brand/soroswap-horizontal-white.svg" alt="Soroswap" width={115} height={40} />
           <span>How to swap and provide liquidity with Soroswap on testnet.</span>
           <span className="sibling-url">hackathons.soroswap.finance</span>
         </a>
       </div>
       <p className="colophon">
-        <img src="/brand/defindex-symbol-color-bg-dark-green.svg" alt="" width={28} height={28} />
+        <img src="/brand/defindex-symbol-lime.svg" alt="" width={28} height={28} />
         DeFindex, yield infrastructure for neobanks, fintechs and wallets.
       </p>
     </footer>

@@ -14,4 +14,8 @@ What the page shows is copied by hand, and nothing checks it:
 - **Rust snippets** must match `vault/src/interface.rs` in stellar-contracts. No check here compiles them, so
   run a changed one from a contract deployed on testnet.
 
+Styling follows the DeFindex institutional brand: every colour is a `--dfx-*` variable on `:root` in
+`src/styles.css`, so add no hex outside that block. No gradients, shadows or glass. The footer is the only dark
+green band, and lime appears only there.
+
 No em dashes in the page's copy.
